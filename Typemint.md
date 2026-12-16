@@ -77,3 +77,5 @@ A doable **Monkeytype fork** tailored for daily stress relief, morning routines,
 - **Recent Calls Tag:** Tag phone numbers in recent calls for future reference without saving them as contacts.
 
 </details>
+
+one can be to type fast and fast and keep a swimmer alive over water, like those games, where user has to shout to control the movement of the game object
