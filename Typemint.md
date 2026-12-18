@@ -1,3 +1,10 @@
+
+
+dictionary and song lyrics and popular words from books and quotes
+
+Quoted and stuff where users can skip and have a recommendation engine like tiktok and Spotify 
+
+
 # Typemint
 
 > [!NOTE] External References
@@ -57,25 +64,5 @@ A doable **Monkeytype fork** tailored for daily stress relief, morning routines,
 
 ---
 
-<details>
-<summary>Other Unrelated Ideas (moved from the pasted Ideas List table)</summary>
-
-- **Online AI SQL Editor:** Create/customize dummy data and ingest CSV, pipe-separated, or JSON data to play around with data (question: how is it different from Kaggle?).
-- **outline ("outlie"):** Lightweight, robust text editor that syncs seamlessly across browser, local, and mobile.
-- **(ai) onlyNews:** Publicly available news focused on crime/violence/road rage/accidents divided by country, district, region, and pincode (AI & API angle); also India-focused street food reviews highlighting creator skills.
-- **superplaylist:** Multiple playlists backed by the Brave ad engine; unlock listening with a `$2` card code.
-- **YouTube Clips:** Anonymous, shareable YouTube cutouts/clips per video, plus Google Clip API to stitch clips together.
-- **Musical Learning:** `audio book + music = musical learning`.
-- **Event Shared Gallery:** Shared photo gallery for events connected via smart QR code.
-- **astrology + tiktok (marketing) + ai:** Inspirational stories of how someone overcame a similar situation ([X reference](https://x.com/iamgdsa/status/1912141018348261395?t=XKEpJFDhWkXRHKJ0i8qSNA&s=09)).
-- **phone.call (`Phone.call`):** Personal, multiple, and multilevel email/phone number generator using [Snowflake IDs](https://medium.com/@jitenderkmr/demystifying-snowflake-ids-a-unique-identifier-in-distributed-computing-72796a827c9d).
-- **Dating Redefined:** Step-by-step gated dating (e.g., chess or open-ended Q&A before photos/chatting), giving users granular control per person.
-- **tutedude + udemy:** Combine the Tutedude framework with Udemy content and demand analytics.
-- **System Design of India:** Model the Indian Parliament and tax system as a system design problem for deeper understanding.
-- **dosil:** Competitive programming based on SOLID principles—start with a vague system/game and add time-bound features focusing on design patterns.
-- **whatsapp clone:** Micro-monetized WhatsApp clone (₹1–₹8 features like scheduling or forwarding to >20 people across 140 countries) + blog/PPT analyzing why businesses aren't built that way.
-- **Recent Calls Tag:** Tag phone numbers in recent calls for future reference without saving them as contacts.
-
-</details>
 
 one can be to type fast and fast and keep a swimmer alive over water, like those games, where user has to shout to control the movement of the game object
